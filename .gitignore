@@ -1,0 +1,6 @@
+# Windows / WSL alternate data stream metadata
+*:Zone.Identifier
+
+# OS metadata
+.DS_Store
+Thumbs.db
