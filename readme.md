@@ -23,14 +23,14 @@ When people share phone photos of their IDs over WhatsApp, printing them directl
 
 No build step or installation required:
 
-1. Download `img-to-a4.html`.
+1. Download `index.html`.
 2. Double-click it to open in any modern browser (Chrome, Edge, Safari, Firefox) on desktop or mobile.
 3. Add your ID photos, drag the 4 corner handles, arrange on the A4 sheet, and click **Download PDF** or **Print A4**.
 
 ### Hosting on GitHub Pages
 
-1. Push `img-to-a4.html` and `readme.md` to a GitHub repository (rename `img-to-a4.html` to `index.html` if you want it served at the root Pages URL, otherwise open `.../img-to-a4.html`).
-2. Go to **Settings → Pages**, select your main branch, and save.
+1. Push `index.html` and `readme.md` to a GitHub repository.
+2. Go to **Settings → Pages**, select your `master` branch and `/ (root)`, and save.
 3. Bookmark the live URL on your phone and desktop—once loaded in a tab, it works completely offline.
 
 ## License
